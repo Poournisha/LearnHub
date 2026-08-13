@@ -1,91 +1,175 @@
-# Welcome to Your Miaoda Project
+# LearnHub 🎓
 
-## Project Info
+## Smart Learning Platform
 
-## Project Directory
+LearnHub is a modern and user-friendly online learning platform designed to help students learn new skills through structured courses, video lessons, quizzes, progress tracking, and personalized learning experiences.
 
-```
-├── README.md # Documentation
-├── components.json # Component library configuration
-├── index.html # Entry file
-├── package.json # Package management
-├── postcss.config.js # PostCSS configuration
-├── public # Static resources directory
-│   ├── favicon.png # Icon
-│   └── images # Image resources
-├── src # Source code directory
-│   ├── App.tsx # Entry file
-│   ├── components # Components directory
-│   ├── context # Context directory
-│   ├── db # Database configuration directory
-│   ├── hooks # Common hooks directory
-│   ├── index.css # Global styles
-│   ├── layout # Layout directory
-│   ├── lib # Utility library directory
-│   ├── main.tsx # Entry file
-│   ├── routes.tsx # Routing configuration
-│   ├── pages # Pages directory
-│   ├── services # Database interaction directory
-│   ├── types # Type definitions directory
-├── tsconfig.app.json # TypeScript frontend configuration file
-├── tsconfig.json # TypeScript configuration file
-├── tsconfig.node.json # TypeScript Node.js configuration file
-└── vite.config.ts # Vite configuration file
-```
+## 🚀 Features
 
-## Tech Stack
+- 🔐 User Registration & Login
+- 👤 User Profile Management
+- 📚 Course Browsing
+- 🎥 Video-Based Learning
+- 📝 Interactive Quizzes
+- 📊 Learning Progress Tracking
+- 🎯 Personalized Learning
+- ⭐ Course Ratings & Feedback
+- 🔒 Secure Authentication
+- 📱 Responsive User Interface
 
-Vite, TypeScript, React, Supabase
+## 🛠️ Tech Stack
 
-## Development Guidelines
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- Supabase
+- Supabase Authentication
+- React Router
+- Lucide React
 
-### How to edit code locally?
+## 📁 Project Structure
 
-You can choose [VSCode](https://code.visualstudio.com/Download) or any IDE you prefer. The only requirement is to have Node.js and npm installed.
+LearnHub/
+├── README.md
+├── components.json
+├── index.html
+├── package.json
+├── postcss.config.js
+├── public/
+│   ├── favicon.png
+│   └── images/
+├── src/
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   ├── routes.tsx
+│   ├── components/
+│   ├── context/
+│   ├── db/
+│   ├── hooks/
+│   ├── layout/
+│   ├── lib/
+│   ├── pages/
+│   ├── services/
+│   └── types/
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
 
-### Environment Requirements
+## ⚙️ Requirements
 
-```
-# Node.js ≥ 20
-# npm ≥ 10
-Example:
-# node -v   # v20.18.3
-# npm -v    # 10.8.2
-```
+Before running LearnHub, make sure the following are installed:
 
-### Installing Node.js on Windows
+- Node.js 20 or higher
+- npm 10 or higher
 
-```
-# Step 1: Visit the Node.js official website: https://nodejs.org/, click download. The website will automatically suggest a suitable version (32-bit or 64-bit) for your system.
-# Step 2: Run the installer: Double-click the downloaded installer to run it.
-# Step 3: Complete the installation: Follow the installation wizard to complete the process.
-# Step 4: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+Check your installed versions:
 
-### Installing Node.js on macOS
+node -v
+npm -v
 
-```
-# Step 1: Using Homebrew (Recommended method): Open Terminal. Type the command `brew install node` and press Enter. If Homebrew is not installed, you need to install it first by running the following command in Terminal:
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-Alternatively, use the official installer: Visit the Node.js official website. Download the macOS .pkg installer. Open the downloaded .pkg file and follow the prompts to complete the installation.
-# Step 2: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+## 📥 Installation
 
-### After installation, follow these steps:
+### 1. Clone the Repository
 
-```
-# Step 1: Download the code package
-# Step 2: Extract the code package
-# Step 3: Open the code package with your IDE and navigate into the code directory
-# Step 4: In the IDE terminal, run the command to install dependencies: npm i
-# Step 5: In the IDE terminal, run the command to start the development server: npm run dev -- --host 127.0.0.1
-# Step 6: if step 5 failed, try this command to start the development server: npx vite --host 127.0.0.1
-```
+git clone <your-repository-url>
 
-### How to develop backend services?
+### 2. Navigate to the Project Directory
 
-Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
+cd LearnHub
 
-## Learn More
+### 3. Install Dependencies
 
-You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
+npm install
+
+## 🔑 Environment Variables
+
+Create a .env file in the root directory and add your Supabase credentials:
+
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+
+Never upload your .env file or private credentials to GitHub.
+
+## 🗄️ Supabase
+
+LearnHub uses Supabase for backend and database services, including:
+
+- User authentication
+- User profiles
+- Course management
+- Learning progress
+- Quiz data
+- Database storage
+
+Configure your Supabase project and required database tables before running the complete application.
+
+## ▶️ Run the Project
+
+Start the development server using:
+
+npm run dev
+
+If required, you can also use:
+
+npx vite --host 127.0.0.1
+
+The application will be available at the local URL displayed in the terminal.
+
+## 🏗️ Production Build
+
+Create an optimized production build:
+
+npm run build
+
+Preview the production build:
+
+npm run preview
+
+## 🎯 Project Goals
+
+The main goals of LearnHub are:
+
+- Make online learning simple and accessible.
+- Provide an engaging digital learning experience.
+- Help students monitor their learning progress.
+- Encourage continuous skill development.
+- Provide personalized learning experiences.
+- Create a scalable platform for modern education.
+
+## 🔮 Future Enhancements
+
+- 🤖 AI-Powered Learning Assistant
+- 🧠 AI-Based Course Recommendations
+- 🏆 Gamification and Achievement Badges
+- 📜 Course Completion Certificates
+- 💬 Student Discussion Forums
+- 🔔 Learning Notifications and Reminders
+- 📈 Advanced Learning Analytics
+- 🎯 Personalized Learning Paths
+- 🌐 Multi-Language Support
+- 📱 Enhanced Mobile Experience
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Test the application.
+5. Commit your changes.
+6. Push the branch.
+7. Create a Pull Request.
+
+## 📄 License
+
+This project is developed for educational purposes.
+
+## 💡 LearnHub
+
+LearnHub — Learn. Practice. Track. Grow. 🚀
+
+Built with React, TypeScript, Vite, Tailwind CSS, and Supabase.
