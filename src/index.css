@@ -1,0 +1,356 @@
+/* stylelint-disable */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   GLOBAL FONT — RAJDHANI
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+/* =========================================================
+   HAND-DRAWN DRAFT DESIGN SYSTEM
+   ========================================================= */
+
+@layer base {
+  :root {
+    /* Hand-Drawn Draft palette */
+
+    --background: 40 33% 98%;
+    --foreground: 0 0% 18%;
+
+    --card: 38 25% 95%;
+    --card-foreground: 0 0% 18%;
+
+    --popover: 40 33% 98%;
+    --popover-foreground: 0 0% 18%;
+
+    --primary: 0 0% 18%;
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 35 18% 88%;
+    --secondary-foreground: 0 0% 18%;
+
+    --muted: 35 18% 88%;
+    --muted-foreground: 0 0% 42%;
+
+    --accent: 0 100% 65%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 33% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 216 64% 40%;
+
+    --radius: 0.75rem;
+
+    /* Hand-drawn blue */
+    --blue-mark: 216 64% 40%;
+
+    /* Paper dot texture */
+    --paper-dot: #e5e0d8;
+
+    /* Charts */
+    --chart-1: 0 100% 65%;
+    --chart-2: 216 64% 40%;
+    --chart-3: 35 18% 55%;
+    --chart-4: 0 0% 18%;
+    --chart-5: 38 50% 70%;
+
+    /* Sidebar */
+    --sidebar-background: 38 25% 95%;
+    --sidebar-foreground: 0 0% 18%;
+    --sidebar-primary: 0 0% 18%;
+    --sidebar-primary-foreground: 40 33% 98%;
+    --sidebar-accent: 35 18% 88%;
+    --sidebar-accent-foreground: 0 0% 18%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 216 64% 40%;
+
+    /* Shadows */
+    --shadow-card: 4px 4px 0 hsl(0 0% 18%);
+    --shadow-hover: 2px 2px 0 hsl(0 0% 18%);
+  }
+
+  .dark {
+    --background: 40 33% 98%;
+    --foreground: 0 0% 18%;
+
+    --card: 38 25% 95%;
+    --card-foreground: 0 0% 18%;
+
+    --popover: 40 33% 98%;
+    --popover-foreground: 0 0% 18%;
+
+    --primary: 0 0% 18%;
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 35 18% 88%;
+    --secondary-foreground: 0 0% 18%;
+
+    --muted: 35 18% 88%;
+    --muted-foreground: 0 0% 42%;
+
+    --accent: 0 100% 65%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 33% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 216 64% 40%;
+
+    --sidebar-background: 38 25% 95%;
+    --sidebar-foreground: 0 0% 18%;
+    --sidebar-primary: 0 0% 18%;
+    --sidebar-primary-foreground: 40 33% 98%;
+    --sidebar-accent: 35 18% 88%;
+    --sidebar-accent-foreground: 0 0% 18%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 216 64% 40%;
+
+    --shadow-card: 4px 4px 0 hsl(0 0% 18%);
+    --shadow-hover: 2px 2px 0 hsl(0 0% 18%);
+  }
+}
+
+/* =========================================================
+   BASE STYLES
+   ========================================================= */
+
+@layer base {
+  * {
+    @apply border-border;
+
+    /* Rajdhani everywhere */
+    font-family: 'Rajdhani', sans-serif;
+
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+
+    margin: 0;
+    font-family: 'Rajdhani', sans-serif;
+
+    /* Paper dot texture */
+    background-image: radial-gradient(
+      #e5e0d8 1px,
+      transparent 1px
+    );
+
+    background-size: 20px 20px;
+  }
+
+  /* All headings also use Rajdhani */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: 'Rajdhani', sans-serif;
+  }
+}
+
+/* =========================================================
+   HAND-DRAWN CARD STYLE
+   ========================================================= */
+
+@layer components {
+  .sketch-card {
+    @apply bg-card border-2 border-foreground;
+
+    box-shadow: var(--shadow-card);
+
+    border-radius:
+      4px 12px 6px 10px /
+      8px 6px 10px 4px;
+
+    transition:
+      box-shadow 0.1s ease,
+      transform 0.1s ease;
+
+    font-family: 'Rajdhani', sans-serif;
+  }
+
+  .sketch-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(2px) translateX(2px);
+  }
+
+  /* =======================================================
+     INPUT
+     ======================================================= */
+
+  .sketch-input {
+    @apply bg-card border-2 border-foreground w-full px-3 py-2;
+
+    border-radius:
+      6px 4px 8px 4px /
+      4px 8px 4px 6px;
+
+    outline: none;
+
+    transition:
+      border-color 0.15s ease,
+      box-shadow 0.15s ease;
+
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 500;
+  }
+
+  .sketch-input:focus {
+    border-color: hsl(var(--ring));
+    box-shadow: 2px 2px 0 hsl(var(--ring));
+  }
+
+  /* =======================================================
+     BUTTON
+     ======================================================= */
+
+  .sketch-btn {
+    @apply inline-flex items-center justify-center border-2 border-foreground px-4 py-2 font-semibold;
+
+    border-radius:
+      6px 10px 8px 4px /
+      8px 4px 6px 10px;
+
+    box-shadow: var(--shadow-card);
+
+    transition:
+      box-shadow 0.1s ease,
+      transform 0.1s ease;
+
+    cursor: pointer;
+
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+  }
+
+  .sketch-btn:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(2px) translateX(2px);
+  }
+
+  .sketch-btn:active {
+    box-shadow: 1px 1px 0 hsl(var(--border));
+    transform: translateY(3px) translateX(3px);
+  }
+
+  .sketch-btn-primary {
+    @apply sketch-btn bg-foreground text-background;
+  }
+
+  .sketch-btn-secondary {
+    @apply sketch-btn bg-secondary text-foreground;
+  }
+
+  .sketch-btn-accent {
+    @apply sketch-btn bg-accent text-accent-foreground;
+  }
+
+  /* =======================================================
+     TAPE DECORATION
+     ======================================================= */
+
+  .tape-top::before {
+    content: '';
+
+    position: absolute;
+    top: -10px;
+    left: 50%;
+
+    transform: translateX(-50%) rotate(-2deg);
+
+    width: 60px;
+    height: 20px;
+
+    background: hsl(var(--accent) / 0.25);
+
+    border: 1.5px solid hsl(var(--accent) / 0.5);
+
+    border-radius: 2px;
+  }
+
+  /* =======================================================
+     DOODLE UNDERLINE
+     ======================================================= */
+
+  .doodle-underline {
+    position: relative;
+    display: inline-block;
+  }
+
+  .doodle-underline::after {
+    content: '';
+
+    position: absolute;
+
+    bottom: -3px;
+    left: 0;
+    right: 0;
+
+    height: 3px;
+
+    background: hsl(var(--accent));
+
+    border-radius: 0 2px 0 2px;
+
+    transform: rotate(-0.5deg);
+  }
+}
+
+/* =========================================================
+   RAJDHANI TYPOGRAPHY HELPERS
+   ========================================================= */
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif !important;
+}
+
+.font-rajdhani-light {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 300;
+}
+
+.font-rajdhani-regular {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 400;
+}
+
+.font-rajdhani-medium {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 500;
+}
+
+.font-rajdhani-semibold {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 600;
+}
+
+.font-rajdhani-bold {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700;
+}
